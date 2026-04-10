@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- 1. Demander à Spring d'instancier la classe DaoImplementation -->
+    <bean id="dao" class="ma.moulayismail.dao.dao.DaoImplementation"></bean>
+
+    <!-- 2. Demander à Spring d'instancier la classe MetierImplementation -->
+    <bean id="metier" class="ma.moulayismail.dao.metier.MetierImplementation">
+        <!-- 3. Faire injection de la dépendance (Appel de la méthode setDao) -->
+        <property name="dao" ref="dao"></property>
+    </bean>
+
+</beans>

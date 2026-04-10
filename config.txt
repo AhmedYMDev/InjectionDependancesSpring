@@ -1,0 +1,2 @@
+ma.moulayismail.dao.dao.DaoImplementation
+ma.moulayismail.dao.metier.MetierImplementation
